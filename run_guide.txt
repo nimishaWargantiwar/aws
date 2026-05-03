@@ -1,0 +1,49 @@
+=====================================
+RUN GUIDE - W2
+=====================================
+
+Project Name: Personal Portfolio Website
+Type: Static Frontend (No server needed)
+
+---
+
+REQUIREMENTS
+------------
+- A modern web browser (Chrome, Firefox, Edge, etc.)
+- No Node.js or server required.
+
+---
+
+STEPS TO RUN
+------------
+
+Option A: Open directly in browser
+  1. Navigate to the w2 folder.
+  2. Double-click on index.html.
+  3. The portfolio page will open in your browser.
+
+Option B: Using VS Code Live Server
+  1. Open VS Code and open the w2 folder.
+  2. Right-click index.html > "Open with Live Server".
+  3. The page opens at http://127.0.0.1:5500 (or similar).
+
+---
+
+HOW TO USE
+----------
+- The page shows a portfolio for "John Doe".
+- Use the navigation bar at the top to jump to sections: About, Skills, Projects, Education, Contact.
+- All sections are on a single scrollable page.
+
+---
+
+TROUBLESHOOTING
+---------------
+
+Problem: Page has no styling (plain text only).
+  - Cause: style.css is not loading.
+  - Fix: Make sure style.css is in the same folder as index.html.
+
+Problem: Navigation links don't scroll to sections.
+  - Cause: The anchor IDs in the HTML must match the href values in the nav links.
+  - Fix: Verify that each section div has the correct id (about, skills, projects, education, contact).

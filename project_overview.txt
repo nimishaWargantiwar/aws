@@ -1,0 +1,55 @@
+=====================================
+PROJECT OVERVIEW - W2
+=====================================
+
+PROBLEM STATEMENT:
+Create a personal portfolio webpage using HTML and CSS. The webpage should
+showcase personal details, skills, projects, educational details, and contact information.
+
+------------------------------------------------------------
+🔹 Project Description
+------------------------------------------------------------
+A single-page personal portfolio website for a web developer named "John Doe".
+It includes clearly separated sections for About Me, Skills, Projects, Education,
+and Contact — all accessible via a sticky navigation bar at the top.
+
+------------------------------------------------------------
+🔹 Framework / Technology Used
+------------------------------------------------------------
+- HTML5  : Page structure, sections, navigation, and content layout.
+- CSS3   : Styling, color theme, card layout, and CSS Grid for two-column sections.
+
+Why this stack?
+- The problem statement specifically requires only HTML and CSS.
+- No JavaScript is needed — the portfolio is purely informational and static.
+- CSS Grid provides a clean two-column layout without any external library.
+
+------------------------------------------------------------
+🔹 File Structure Explanation
+------------------------------------------------------------
+w2/
+├── index.html  → Contains all sections: header, navbar, about, skills, projects, education, contact.
+└── style.css   → Defines the color theme (orange #c8641a, beige background), card styles, grid layout, and navbar.
+
+- index.html links to style.css via <link rel="stylesheet">.
+- Navigation links use anchor tags (#about, #skills, etc.) that scroll to matching section IDs.
+- All styling is external — index.html contains no inline styles.
+
+------------------------------------------------------------
+🔹 Workflow / Logic
+------------------------------------------------------------
+Step 1: User opens index.html in a browser.
+Step 2: The header displays the developer's name and title.
+Step 3: The sticky navbar at the top provides links to each section.
+Step 4: Clicking a nav link scrolls the page to the corresponding section.
+Step 5: Skills and Education are displayed side-by-side using CSS Grid (two columns).
+Step 6: Projects and Contact sections are full-width cards below the grid.
+
+------------------------------------------------------------
+🔹 Key Features
+------------------------------------------------------------
+- Sticky navigation bar with smooth anchor-based scrolling.
+- Two-column grid layout for Skills and Education sections.
+- Card-based design with rounded corners and consistent orange theme.
+- Fully static — no JavaScript required.
+- Clean separation of content (HTML) and presentation (CSS).
